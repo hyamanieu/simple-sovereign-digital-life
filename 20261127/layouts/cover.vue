@@ -4,6 +4,13 @@ import { useSlideContext } from '@slidev/client'
 
 const { $frontmatter } = useSlideContext()
 
+// Leave full URLs and data URIs alone, prefix the base on local paths
+function withBase(path: string) {
+  if (/^(https?:)?\/\/|^data:/.test(path)) return path
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+  return `${base}/${path.replace(/^\//, '')}`
+}
+
 const style = computed(() => {
   const bg = $frontmatter.background
   if (!bg) return {}
@@ -14,7 +21,7 @@ const style = computed(() => {
   const overlay = `linear-gradient(rgba(46, 52, 64, ${o}), rgba(46, 52, 64, ${o}))`
 
   return {
-    backgroundImage: `${overlay}, url(${bg})`,
+    backgroundImage: `${overlay}, url("${withBase(bg)}")`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
   }
