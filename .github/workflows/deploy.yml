@@ -1,0 +1,63 @@
+name: Deploy slides to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      # The slides live in the 20261127/ subfolder, not at the repo root
+      - name: Install dependencies
+        working-directory: 20261127
+        run: npm install
+
+      # GitHub Pages serves this repo at /<repo>/, and the deck at /<repo>/20261127/
+      - name: Compute base path
+        run: echo "SLIDEV_BASE=/$(basename "${GITHUB_REPOSITORY}")/20261127/" >> "$GITHUB_ENV"
+
+      - name: Build slides
+        working-directory: 20261127
+        run: npm run build -- --base "$SLIDEV_BASE"
+
+      # upload-pages-artifact uses the contents of `path` as the site root,
+      # so re-stage dist under 20261127/ to keep the subfolder in the URL
+      - name: Stage site
+        run: |
+          mkdir -p /tmp/site
+          cp -r 20261127/dist /tmp/site/20261127
+
+      - uses: actions/configure-pages@v4
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
