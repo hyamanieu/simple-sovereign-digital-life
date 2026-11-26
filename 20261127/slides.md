@@ -3,7 +3,7 @@ theme: nord
 colorSchema: dark
 # Image from a curated Unsplash collection by Anthony
 # like them? see https://unsplash.com/collections/94734566/slidev
-background: ./images/parrish-freeman-cover.jpg
+background: /images/parrish-freeman-cover.jpg
 overlay: 0.9
 # some information about your slides (markdown enabled)
 title: A journey to sovereignty
@@ -78,7 +78,7 @@ layout: center
 
 
 <div class="text-center">
-<img class="h100 m-auto rounded-md drop-shadow-md" src="./images/Cambridge_Analytica_protest_Parliament_Square1.jpg">
+<img class="h100 m-auto rounded-md drop-shadow-md" src="/images/Cambridge_Analytica_protest_Parliament_Square1.jpg">
 </div>
 
 Cambridge Analytica scandal
@@ -99,7 +99,7 @@ layout: two-cols-header
 
 ::left::
 <div class="text-center">
-<img class="h80 m-auto rounded-md drop-shadow-md" src="./images/Francesca_Albanese.jpg">
+<img class="h80 m-auto rounded-md drop-shadow-md" src="/images/Francesca_Albanese.jpg">
 <div v-after>Albanese, UN special rapporteur</div>
 </div>
 
@@ -107,7 +107,7 @@ layout: two-cols-header
 ::right::
 
 <div class="text-center">
-<img class="h80 m-auto rounded-md drop-shadow-md" src="./images/judge_nicolas_guillou.jpg">
+<img class="h80 m-auto rounded-md drop-shadow-md" src="/images/judge_nicolas_guillou.jpg">
 <div v-after>Guillou, ICC judge</div>
 </div>
 
@@ -117,14 +117,14 @@ layout: two-cols-header
 ---
 transition: slide-up
 layout: image-right
-image: ./images/Elon_weed.jpg
+image: /images/Elon_weed.jpg
 ---
 
 ## Personal decision of unnaccountable billionaires become world-wide public policy
 ---
 transition: slide-up
 layout: image-left
-image: ./images/couchsurfing-paywall.png
+image: /images/couchsurfing-paywall.png
 ---
 
 # Vendor lock-in
@@ -337,7 +337,7 @@ some LLM
 
 ---
 layout: image-left
-image: ./images/newPipe-sideloading-warning-androidauthority.com.jpg.webp
+image: /images/newPipe-sideloading-warning-androidauthority.com.jpg.webp
 ---
 
 Google planned to disallow apps **even outside of Google Play** to be installed by uncertified developers.
@@ -371,7 +371,7 @@ layout: default
 ---
 transition: slide-up
 layout: image-right
-image: ./images/advanced_privacy.png
+image: /images/advanced_privacy.png
 ---
 # pros
 
@@ -382,7 +382,7 @@ image: ./images/advanced_privacy.png
 ---
 transition: slide-up
 layout: default
-image: ./images/advanced_privacy.png
+image: /images/advanced_privacy.png
 ---
 # Cons
 
@@ -471,7 +471,7 @@ It costs nothing to try, ~130€/year for storage > 500GiB
 layout: cover
 # Image from a curated Unsplash collection by Anthony
 # like them? see https://unsplash.com/collections/94734566/slidev
-background: ./images/andrew-neel-qa.jpg
+background: /images/andrew-neel-qa.jpg
 ---
 
 # Q&A
