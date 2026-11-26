@@ -1,15 +1,7 @@
 /* Darker Nord for dark mode only */
 
-html { outline: 8px solid red !important; }
-
 :root {
-  --dark0: #000000;  /* slide background (was #2e3440) */
+  --dark0: #1f242d;  /* slide background (was #2e3440) */
   --dark1: #272d38;  /* code blocks, panels, table headers (was #3b4252) */
   --dark2: #343c4a;  /* borders (was #434c5e) */
-
-
-  --frost0: #1f242d;
-  --frost1: #1f242d;
-  --frost2: #1f242d;
-  --frost3: #1f242d;
 }

@@ -1,7 +1,0 @@
-/* Darker Nord for dark mode only */
-
-:root {
-  --dark0: #1f242d;  /* slide background (was #2e3440) */
-  --dark1: #272d38;  /* code blocks, panels, table headers (was #3b4252) */
-  --dark2: #343c4a;  /* borders (was #434c5e) */
-}
