@@ -24,7 +24,7 @@
 
 ## Intro
 
-I wanted my data back. Simply. No stack to maintain, no engineering degree required, just my files, my memories, my documents under my control. 
+I want to keep my personal data private. Simply. No stack to maintain, no engineering degree required, just my files, my memories, my documents under my control.
 
 The **push**: Google knows pretty much everything about me. My e-mails, my positions, my pictures, [my keystrokes](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin) and maybe even [my DNA](https://en.wikipedia.org/wiki/Anne_Wojcicki). 
 
@@ -32,7 +32,7 @@ The **pull** was the upcoming payment deadlines for my Google One and LastPass F
 
 The **icing on the cake** is the set of US surveillance laws like the CLOUD Act and FISA, which grant authorities access to data held by American companies.
 
-But really, it was about ownership: our data is a reflection of our lives, and I wanted to decide who holds it.
+Our data is a reflection of our lives, and I wanted to decide who holds it.
 
 This repository documents the choices I made, the trade-offs I encountered, and the concrete steps I took to move away from American corporate cloud services. It is a work in progress, even small steps count, and it *is* feasible 🙌.
 
@@ -112,13 +112,13 @@ If you are inspired to start your own journey, here is a practical path:
 No tool is perfect. Here is what hurts:
 
 - **KeePass**: KeePassXC works really well. However, for Keepass2Android and Tusk, the WebDAV protocol is used, and it is advised to create an extra Nextcloud login to ensure your entire files aren't accessible. It is a bit cumbersome additional work for the smartphone app, but it works well. However, with Tusk, it generates conflicts when you want to browse your Nextcloud website with your primary login.
-- **Nextcloud**: E2EE is a bit clumsy on the desktop app and imposes encryption only on top folders. A couple of times, it removed an entire encrypted folder locally, and I had to re-sync. The web interface is excellent, but Memories still lags behind Google Photos in polish. I feel relatively as Hetzner offers to come back to a previous state very easily.
+- **Nextcloud**: E2EE is a bit clumsy on the desktop app and imposes encryption only on top folders. A couple of times, it removed locally an entire encrypted folder, and I had to re-sync. There is an [open issue on their repository](https://github.com/nextcloud/desktop/issues/9345). The web interface is excellent, but Memories still lags behind Google Photos in polish. I feel my data are relatively safe as Hetzner offers to come back to a previous state very easily.
 - **/e/OS**: Some apps (banking and linking WearOS devices) will not work at all. Some other apps can work correctly with microG tweaks: you still need Google. More info [here](e_os_apps.md).
 
 
 ## Documentation
 
-- Presentation: Journey to sovereignty: Slides from my talk on regaining digital control (work in progress)
+- **Presentation**: Journey to sovereignty: Slides from my talk on keeping your personal data private can be found [here](https://hyamanieu.github.io/simple-sovereign-digital-life/20261127/) ([PDF version](20261127/A%20journey%20to%20sovereignty%20-%20Slidev.pdf), [Markdown version](20261127/slides.md)).
 - How-to guide: Detailed step-by-step instructions (work in progress)
 
 ## Get in touch
