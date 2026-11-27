@@ -26,6 +26,7 @@ transition: slide-up
 comark: true
 # duration of the presentation
 duration: 20min
+hideInToc: true
 ---
 # A journey to sovereignty
 
@@ -57,6 +58,7 @@ And a successfull OSS project is defined by being at a center of a *cooperative*
 ---
 transition: slide-up
 layout: center
+hideInToc: true
 ---
 
 # What is this presentation about?
@@ -70,11 +72,12 @@ layout: fact
 
 # Why?
 
-**unprecedented power cencentration in the hands of a few**
+**Unprecedented power cencentration in the hands of a few**
 
 ---
 transition: slide-up
 layout: center
+hideInToc: true
 ---
 
 
@@ -87,6 +90,7 @@ Cambridge Analytica scandal
 ---
 transition: slide-up
 layout: two-cols-header
+hideInToc: true
 ---
 
 <v-click>
@@ -119,6 +123,7 @@ layout: two-cols-header
 transition: slide-up
 layout: image-right
 image: /images/Elon_weed.jpg
+hideInToc: true
 ---
 
 ## Personal decision of unnaccountable billionaires become world-wide public policy
@@ -126,6 +131,7 @@ image: /images/Elon_weed.jpg
 transition: slide-up
 layout: image-left
 image: /images/couchsurfing-paywall.png
+hideInToc: true
 ---
 
 # Vendor lock-in
@@ -134,10 +140,12 @@ image: /images/couchsurfing-paywall.png
 - lack of alternatives
 - emotional attachment to your personnal data
 
+<!-- Speak about Google and the 15GiB wall where gmail and Google Photos are bundled together -->
 
 ---
 transition: slide-up
 layout: quote
+hideInToc: true
 ---
 
  # "Every time you spend money, you're casting a vote for the kind of world you want."
@@ -146,6 +154,7 @@ layout: quote
 ---
 transition: slide-up
 layout: full
+hideInToc: true
 ---
 
 # My own reasons 
@@ -160,6 +169,7 @@ even maybe my DNA
 ---
 transition: slide-up
 layout: full
+hideInToc: true
 ---
 
 # What I needed
@@ -179,6 +189,7 @@ layout: full
 ---
 transition: slide-up
 layout: full
+hideInToc: true
 ---
 
 # Step 1: The password manager
@@ -195,6 +206,7 @@ LastPass costs tons of money and only stores passwords.
 ---
 transition: slide-down
 layout: full
+hideInToc: true
 ---
 
 # Step 2: Data and photo storage
@@ -204,7 +216,7 @@ layout: full
 - Nextcloud host:
   - Murena Workspace 🇫🇷
   - Nextcloud GmbH 🇩🇪
-  - <span v-mark.circle.green="1">Hetzner Storage Share 🇩🇪</span>
+  - <span v-mark.circle.green="1">Hetzner Storage Share 🇩🇪</span> <v-click next> <span v-mark.underline.red="1">5€/month</span> </v-click>
 
 ---
 transition: slide-up
@@ -221,7 +233,7 @@ layout: full
 | Tool | Usage |
 |------|-------|
 | KeePassXC | Desktop + Browser extension w/ Nextcloud client |
-| Keepass2Android | Android |
+| Keepass2Android* | Android |
 | Tusk* | Browser extension w/o Nextcloud client |
 
 </div>
@@ -230,6 +242,8 @@ layout: full
 \* *note: on Nextcloud, advised to create a separate account. Also compatible with Google Drive, Dropbox, and onedrive.*
 
 </div>
+
+<!-- KeePass was used as it works offline as long as I have a local copy of the file -->
 
 ---
 layout: full
@@ -250,9 +264,12 @@ layout: full
 - Note, Talk, Tasks, Forms, Calendar, Contacts, Appointment manager... all between your instance and your device
 
 </v-click>
+
+<!-- Who has created a Google account for a team project although it's not their main? -->
 ---
 transition: slide-left
 layout: full
+hideInToc: true
 ---
 
 # Moving all my data: Passwords
@@ -268,6 +285,7 @@ flowchart LR
 ---
 transition: slide-left
 layout: full
+hideInToc: true
 ---
 
 # Moving all my data: Google Photos
@@ -277,7 +295,9 @@ Enable the [Memories app](https://memories.gallery/) on Nextcloud
 
 ```mermaid
 flowchart LR
-    A[Google Takeout] --> B[decompress locally] --> C[adapt Laggner's script *] --> D[execute to copy into synced folder] --> E[send generated script to Hetzner's support]
+    A[Google Takeout] --> B[decompress locally] --> 
+    C[adapt Laggner's script *] --> D[execute to copy into synced folder] 
+    --> E[send generated script to Hetzner's support]
 ```
 
 <div class="absolute left-30px bottom-30px">
@@ -290,6 +310,7 @@ flowchart LR
 ---
 transition: slide-left
 layout: statement
+hideInToc: true
 ---
 
 # Moving all my data
@@ -307,6 +328,7 @@ Well it did a very average job, but it still helped.
 ---
 transition: slide-left
 layout: statement
+hideInToc: true
 ---
 
 # Moving the last bits
@@ -331,6 +353,7 @@ layout: section
 ---
 transition: slide-up
 layout: quote
+hideInToc: true
 ---
 
 # "/e/OS is to Android what Ubuntu is to Linux"
@@ -339,6 +362,7 @@ some LLM
 ---
 layout: image-left
 image: /images/newPipe-sideloading-warning-androidauthority.com.jpg.webp
+hideInToc: true
 ---
 
 Google planned to disallow apps **even outside of Google Play** to be installed by uncertified developers.
@@ -350,6 +374,7 @@ Still, Google has a **monopoly** on **Android OS**
 ---
 transition: slide-up
 layout: default
+hideInToc: true
 ---
 # My steps
 *~ couple of days*
@@ -373,6 +398,7 @@ layout: default
 transition: slide-up
 layout: image-right
 image: /images/advanced_privacy.png
+hideInToc: true
 ---
 # pros
 
@@ -384,6 +410,7 @@ image: /images/advanced_privacy.png
 transition: slide-up
 layout: default
 image: /images/advanced_privacy.png
+hideInToc: true
 ---
 # Cons
 
@@ -412,16 +439,18 @@ Easy to use by bank app developpers...
 
 <div v-click>
 
-There exists a standard Android hardware attestation API. 
+There exists a **standard** Android hardware attestation API. 
 
-**The only solution is to tell our banks to use the standard than Google's solution.**
+*Solution*: use the website.
 
-Meanwhile, websites can still be accessed
+**And tell our banks to use the standard rather than Google's solution.**
+
 
 </div>
 
 ---
 layout: default
+hideInToc: true
 ---
 # To sum up
 
@@ -431,6 +460,8 @@ layout: default
 
 ## 3. /e/OS as phone OS
 
+---
+hideInToc: true
 ---
 
 # What's left?
@@ -446,33 +477,43 @@ layout: default
 # What about non-nerds?
 *Want a simple solution within minutes?*
 
-Move away from Google Workspace/Microsoft 365:
+<span v-mark.underline.orange>Keep Android or iOS. Use a VPN (proton), use Brave.</span>
+
+<v-click next>
+
+<span v-mark.underline.orange="2">Move away from Google products/Microsoft 365:</span>
 
 <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-8 mt-10">
 
   <div class="border-2 border-white/30 rounded-xl p-6 text-center">
     <div class="text-3xl font-bold mb-3">Murena Workspace</div>
-    <p>Nextcloud-based, user-focussed. Use Nextcloud-password.</p>
+    <p>Nextcloud-based, user-focussed.</p>
+    <p> Use Nextcloud-password.</p>
   </div>
 
   <div class="text-7xl font-bold">OR</div>
 
   <div class="border-2 border-white/30 rounded-xl p-6 text-center">
     <div class="text-3xl font-bold mb-3">Proton Suite</div>
-    <p>Still centralized, but owned by a foundation and serious on data privacy. Adds a VPN and an LLM (luma).</p>
+    <p>Still centralized, but owned by a foundation and serious on data privacy.</p>
+    <p> Adds a VPN and an LLM (luma).</p>
   </div>
 
 </div>
 
-Keep Android or iOS. Use proton VPN.
 
 It costs nothing to try, ~130€/year for storage > 500GiB
+
+</v-click>
 
 ---
 layout: cover
 # Image from a curated Unsplash collection by Anthony
 # like them? see https://unsplash.com/collections/94734566/slidev
 background: /images/andrew-neel-qa.jpg
+hideInToc: true
 ---
 
 # Q&A
+
+<Toc columns="3"/>
